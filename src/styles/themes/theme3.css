@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.theme3 {
+  --bg-color: #f0f8ff;
+  --text-color: #333;
+  --primary-color: #ff6b6b;
+  --secondary-color: #ff5252;
+  --accent-color: #4ecdc4;
+  --font-family: 'Pacifico', cursive;
+}
+
+.header-theme3 {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.content-theme3 {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+}
+
+.card-theme3 {
+  background-color: white;
+  color: #333;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.button-theme3 {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 20px;
+}
+
+.button-theme3:hover {
+  background-color: var(--secondary-color);
+  transform: scale(1.05);
+}
